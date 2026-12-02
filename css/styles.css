@@ -131,6 +131,7 @@ h3 {
 
 .btn:hover {
     background-color: transparent;
+    color: var(--color-accent);
 }
 
 /* Konturknapp för mörk bakgrund */
@@ -197,10 +198,18 @@ body > header img {
 /* 6. Hero
    ========================================================================== */
 .hero {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
     position: relative;
     isolation: isolate;
+    min-height: calc(100svh - 80px);
     padding-block: 140px;
     color: var(--color-white);
+}
+
+.hero .container {
+    width: 100%;
 }
 
 .hero > img {
