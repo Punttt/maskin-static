@@ -304,6 +304,10 @@ body > header img {
     padding: 1rem;
 }
 
+.card p {
+    margin-bottom: 1rem;
+}
+
 .card img {
     width: 100%;
     aspect-ratio: 16 / 10;
