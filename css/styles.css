@@ -124,8 +124,14 @@ time {
     gap: 24px;
 }
 
-.section h1,
-.section h2,
+/* Staplar innehåll i en kolumn med jämnt avstånd */
+.stack {
+    display: grid;
+    gap: 24px;
+}
+
+.section .intro,
+.section h1, h2,
 .section .eyebrow{
     text-align: center;
 }
