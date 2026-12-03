@@ -280,6 +280,20 @@ body > header img {
     color: var(--color-accent);
 }
 
+/* Uppmaning – avslutande sektion med centrerad text och knapp
+   ========================================================================== */
+.cta {
+    padding-block: var(--space);
+    text-align: center;
+    background-color: var(--color-dark);
+}
+
+.cta h2, .cta p { color: var(--color-white); }
+
+.cta p {
+    margin-bottom: 24px;
+}
+
 /* 7. Kort – används för tjänster, nyheter och personal
    ========================================================================== */
 .card {
