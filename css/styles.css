@@ -81,6 +81,11 @@ h3 {
     margin-bottom: 8px;
 }
 
+time {
+    font-size: 12px;
+    font-style: italic;
+}
+
 /* Liten etikett ovanför rubriker */
 .eyebrow {
     display: block;
@@ -99,6 +104,11 @@ h3 {
     margin-inline: auto;
     padding-inline: 24px;
 }
+.container-md {
+    max-width: 750px;
+    margin-inline: auto;
+    padding-inline: 24px;
+}
 
 .section {
     padding-block: var(--space);
@@ -114,8 +124,9 @@ h3 {
     gap: 24px;
 }
 
+.section h1,
 .section h2,
-.section .eyebrow {
+.section .eyebrow{
     text-align: center;
 }
 .section .btn {
@@ -277,6 +288,7 @@ body > header img {
     width: 100%;
     aspect-ratio: 16 / 10;
     object-fit: cover;
+    margin-bottom: 0.5rem;
 }
 
 .card__body {
