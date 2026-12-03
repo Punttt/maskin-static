@@ -22,7 +22,7 @@
     --font-body: "Barlow", sans-serif;
 
     --radius: 6px;
-    --space: 80px;
+    --space: 40px;
 }
 
 /* 2. Bas
@@ -113,6 +113,17 @@ h3 {
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 24px;
 }
+
+.section h2,
+.section .eyebrow {
+    text-align: center;
+}
+.section .btn {
+    display: block;
+    width: fit-content;
+    margin: 2rem auto 0;
+}
+
 
 /* Två kolumner, t.ex. text + bild eller innehåll + sidebar */
 .split {
