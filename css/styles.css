@@ -35,6 +35,14 @@
     padding: 0;
 }
 
+a {
+    color: var(--color-accent);
+}
+
+a:hover {
+    color: var(--color-dark);
+}
+
 body {
     font-family: var(--font-body);
     line-height: 1.6;
@@ -55,7 +63,7 @@ h1,
 h2,
 h3 {
     font-family: var(--font-heading);
-    line-height: 1.2;
+    line-height: 1.6;
     color: var(--color-dark);
 }
 
@@ -251,6 +259,7 @@ body > header img {
     border: 1px solid var(--color-border);
     border-radius: var(--radius);
     overflow: hidden;
+    padding: 1rem;
 }
 
 .card img {
