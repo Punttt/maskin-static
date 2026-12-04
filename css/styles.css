@@ -158,9 +158,45 @@ time {
 /* Två spalter för textsidor: innehåll till vänster (60 %), sidopanel till höger (40 %) */
 .grid-aside {
     display: grid;
-    grid-template-columns: 70% 30%;
+    grid-template-columns: 7fr 3fr;
     gap: 24px;
     align-items: start;
+}
+
+/* Sidopanel – innehållsförteckning som följer med vid scroll */
+.aside-panel {
+    position: sticky;
+    top: 104px; /* headerns höjd (80px) + luft */
+}
+
+.aside-panel h3 {
+    margin-bottom: 12px;
+    font-size: 0.85rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+}
+
+.aside-panel li {
+    border-bottom: 1px solid var(--color-border);
+}
+
+.aside-panel li:last-child {
+    border-bottom: 0;
+}
+
+.aside-panel a {
+    display: block;
+    padding: 12px 0 12px 12px;
+    font-weight: 500;
+    color: var(--color-dark);
+    text-decoration: none;
+    border-left: 3px solid transparent;
+}
+
+.aside-panel a:hover {
+    background-color: var(--color-accent-soft);
+    border-left-color: var(--color-accent);
 }
 
 /* 4. Knappar
@@ -432,6 +468,12 @@ body > footer a {
 
     .grid-aside {
         grid-template-columns: 1fr;
+    }
+
+    /* På mobil: innehållsförteckningen överst och utan sticky */
+    .aside-panel {
+        position: static;
+        order: -1;
     }
 
     .hero {
