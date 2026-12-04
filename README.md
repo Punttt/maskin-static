@@ -2,7 +2,7 @@
 
 Statisk webbplats för det fiktiva företaget Maskinservice i Sundsvall, som erbjuder markarbeten, trädfällning och transporter. Byggd i kursen Programmering i WordPress (Laboration 4.1) och används som grund för ett eget WordPress-tema i Laboration 4.2.
 
-**Publicerad webbplats:** _länk läggs in här_
+**Publicerad webbplats:** https://punttt.github.io/maskin-static/
 
 ## Sidor
 - Startsida
