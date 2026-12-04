@@ -357,6 +357,16 @@ body > header img {
     margin-bottom: 1rem;
 }
 
+/* Kort i ett rutnät: lika höga, och sista länken trycks ner till botten */
+.grid .card {
+    display: flex;
+    flex-direction: column;
+}
+
+.grid .card > a:last-child {
+    margin-top: auto;
+}
+
 .card img {
     width: 100%;
     aspect-ratio: 16 / 10;
@@ -424,6 +434,11 @@ body > footer h2 {
 
 body > footer a {
     color: inherit;
+}
+
+footer .footer-logo {
+    width: 130px;
+    height: auto;
 }
 
 /* 10. Responsivt
